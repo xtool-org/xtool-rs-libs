@@ -26,7 +26,8 @@ let binaryTarget: Target = if useSystemLibrary {
 } else {
     .binaryTarget(
         name: "XToolRSBinary",
-        path: "out/XToolRSBinary.artifactbundle"
+        url: "https://github.com/xtool-org/xtool-rs-libs/releases/download/source-0.3.0/XToolRSBinary.artifactbundle.zip",
+        checksum: "89e78392cb3c47a7c678c40db6cb47366bb69223c206efa3e362ea125eb6393e"
     )
 }
 
